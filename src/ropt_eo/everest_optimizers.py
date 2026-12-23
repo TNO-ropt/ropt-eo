@@ -99,7 +99,7 @@ class EverestOptimizers(Backend):
         Args:
             backend_config: The configuration for the backend, containing the
                             method name and options.
-        """  # ruff: ignore[docstring-missing-exception]
+        """  # ruff: ignore[undocumented-raised-exception]
         self._config = backend_config
         _, _, method = backend_config.method.lower().rpartition("/")
         if method not in {_METHOD, "default"}:
